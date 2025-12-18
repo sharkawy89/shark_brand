@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHARK - Modern Jewelry & Accessories</title>
+    <meta name="description"
+        content="Discover SHARK's exclusive collection of modern jewelry, bracelets, and accessories. Bold designs for the fearless generation.">
+    <link rel="stylesheet" href="sharkbrand.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Top Header -->
+    <div class="top-header">
+        <div class="container">
+            <div class="top-header-content">
+                <div class="language-switcher">
+                    <a href="#" class="lang-link active">EN</a>
+                    <span class="separator">|</span>
+                    <a href="#" class="lang-link">AR</a>
+                </div>
+                <div class="top-links">
+                    <a href="#" class="top-link">Global</a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="#" class="top-link">Store Locator</a>
+                    <a href="#" class="top-link">Contact</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-gem"></i>
+                            <span class="brand-text">SHARK</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="nav-menu">
+                    <a href="#home" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        Home
+                    </a>
+                    <a href="#bracelets" class="nav-link">
+                        <i class="fas fa-gem"></i>
+                        Bracelets
+                    </a>
+                    <a href="#necklaces" class="nav-link">
+                        <i class="fas fa-ring"></i>
+                        Necklaces
+                    </a>
+                    <a href="#accessories" class="nav-link">
+                        <i class="fas fa-watch"></i>
+                        Accessories
+                    </a>
+                    <a href="#collections" class="nav-link">
+                        <i class="fas fa-star"></i>
+                        Collections
+                    </a>
+                    <a href="#about" class="nav-link">
+                        <i class="fas fa-info-circle"></i>
+                        About
+                    </a>
+                    <a href="#search" class="nav-link search-link">
+                        <i class="fas fa-search"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                    <span class="hamburger"></span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#home" class="mobile-nav-link" onclick="closeMobileMenu()">Home</a>
+                <a href="#bracelets" class="mobile-nav-link" onclick="closeMobileMenu()">Bracelets</a>
+                <a href="#necklaces" class="mobile-nav-link" onclick="closeMobileMenu()">Necklaces</a>
+                <a href="#accessories" class="mobile-nav-link" onclick="closeMobileMenu()">Accessories</a>
+                <a href="#collections" class="mobile-nav-link" onclick="closeMobileMenu()">Collections</a>
+                <a href="#about" class="mobile-nav-link" onclick="closeMobileMenu()">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Bold. Modern.
+                    <span class="hero-highlight">SHARK</span>
+                </h1>
+                <p class="hero-description">
+                    Discover our exclusive collection of modern jewelry and accessories.
+                    Designed for the fearless generation who dares to stand out.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary">
+                        Explore Collection
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <button class="btn btn-secondary">Shop Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase Section -->
+    <section class="product-showcase">
+        <div class="container">
+            <div class="showcase-container">
+                <!-- Product Carousel -->
+                <div class="product-carousel">
+                    <div class="carousel-wrapper">
+                        <div class="carousel-track" id="carouselTrack">
+                            <!-- Product 1 -->
+                            <div class="product-slide active">
+                                <div class="product-display">
+                                    <div class="product-large">
+                                        <div class="product-item large-item">
+                                            <div class="jewelry-display black-jewelry">
+                                                <div class="jewelry-label">
+                                                    <div class="label-content">
+                                                        <h3>SHARK Elite</h3>
+                                                        <p>Carbon Fiber Bracelet</p>
+                                                        <div class="jewelry-icons">
+                                                            <i class="fas fa-gem jewelry-icon"></i>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="product-small">
+                                        <div class="product-item small-item">
+                                            <div class="jewelry-display black-jewelry">
+                                                <div class="jewelry-label">
+                                                    <div class="label-content">
+                                                        <h4>SHARK Elite</h4>
+                                                        <p>Carbon Fiber</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Product 2 -->
+                            <div class="product-slide">
+                                <div class="product-display">
+                                    <div class="product-large">
+                                        <div class="product-item large-item">
+                                            <div class="jewelry-display silver-jewelry">
+                                                <div class="jewelry-label">
+                                                    <div class="label-content">
+                                                        <h3>SHARK Silver</h3>
+                                                        <p>Premium Steel Collection</p>
+                                                        <div class="jewelry-icons">
+                                                            <i class="fas fa-ring jewelry-icon"></i>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="product-small">
+                                        <div class="product-item small-item">
+                                            <div class="jewelry-display silver-jewelry">
+                                                <div class="jewelry-label">
+                                                    <div class="label-content">
+                                                        <h4>SHARK Silver</h4>
+                                                        <p>Steel Collection</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Product 3 -->
+                            <div class="product-slide">
+                                <div class="product-display">
+                                    <div class="product-large">
+                                        <div class="product-item large-item">
+                                            <div class="jewelry-display gold-jewelry">
+                                                <div class="jewelry-label">
+                                                    <div class="label-content">
+                                                        <h3>SHARK Gold</h3>
+                                                        <p>Luxury Edition</p>
+                                                        <div class="jewelry-icons">
+                                                            <i class="fas fa-crown jewelry-icon"></i>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="product-small">
+                                        <div class="product-item small-item">
+                                            <div class="jewelry-display gold-jewelry">
+                                                <div class="jewelry-label">
+                                                    <div class="label-content">
+                                                        <h4>SHARK Gold</h4>
+                                                        <p>Luxury Edition</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Carousel Navigation -->
+                    <button class="carousel-btn prev-btn" onclick="changeSlide(-1)">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="carousel-btn next-btn" onclick="changeSlide(1)">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+
+                    <!-- Pagination Dots -->
+                    <div class="carousel-pagination">
+                        <span class="dot active" onclick="currentSlide(1)"></span>
+                        <span class="dot" onclick="currentSlide(2)"></span>
+                        <span class="dot" onclick="currentSlide(3)"></span>
+                    </div>
+
+                    <!-- Learn More Button -->
+                    <div class="learn-more-section">
+                        <button class="btn btn-primary learn-more-btn">
+                            Explore Collection
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Thumbnails Section -->
+    <section class="thumbnails-section">
+        <div class="container">
+            <div class="thumbnails-grid">
+                <div class="thumbnail-item">
+                    <div class="thumbnail-image">
+                        <div class="placeholder-image bracelet">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-item">
+                    <div class="thumbnail-image">
+                        <div class="placeholder-image necklace">
+                            <i class="fas fa-ring"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="thumbnail-item">
+                    <div class="thumbnail-image">
+                        <div class="placeholder-image watch">
+                            <i class="fas fa-watch"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="sharkbrand.js"></script>
+</body>
+
+</html>
